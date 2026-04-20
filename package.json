@@ -1,0 +1,32 @@
+{
+  "name": "broadcast-server",
+  "version": "0.1.0",
+  "description": "CLI broadcast server and client built with TypeScript and Node.js",
+  "type": "module",
+  "bin": {
+    "broadcast-server": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "node --import tsx --test src/**/*.test.ts"
+  },
+  "keywords": [
+    "websocket",
+    "broadcast",
+    "cli",
+    "typescript"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
